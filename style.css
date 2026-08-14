@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #020205;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    cursor: none;
+    overflow-x: hidden;
+}
+
+#cursor-heart {
+    position: fixed;
+    z-index: 10000;
+    pointer-events: none;
+    font-size: 30px;
+    transform: translate(-50%, -50%);
+    filter: drop-shadow(0 0 10px #ff4d6d);
+}
+
+#universe-container {
+    position: relative;
+    width: 100%;
+}
+
+#starCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+}
+
+.scene {
+    height: 150vh; /* Extra height creates the "flying" duration */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 1000px;
+}
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 5rem;
+    text-align: center;
+    animation: glow 3s infinite alternate;
+}
+
+/* Photo Planets */
+.photo-planet {
+    width: 400px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 50px rgba(212, 175, 55, 0.1);
+    transform: rotateY(-10deg) rotateX(5deg);
+    transition: transform 0.5s ease;
+}
+
+.photo-planet img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.caption {
+    font-family: 'Dancing Script';
+    font-size: 1.8rem;
+    color: #f9e27d;
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* Final Letter */
+.letter-nebula {
+    max-width: 600px;
+    padding: 40px;
+    background: radial-gradient(circle, rgba(255,182,193,0.1) 0%, rgba(0,0,0,0) 70%);
+    text-align: center;
+}
+
+#typewriter-text {
+    font-size: 1.3rem;
+    line-height: 1.8;
+    color: #eee;
+}
+
+.gold-line {
+    height: 2px;
+    width: 100px;
+    background: #d4af37;
+    margin: 20px auto;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #fff, 0 0 20px #ff4d6d; }
+    to { text-shadow: 0 0 20px #fff, 0 0 40px #ff4d6d; }
+}
